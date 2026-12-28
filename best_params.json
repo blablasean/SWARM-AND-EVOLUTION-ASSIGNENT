@@ -1,0 +1,1 @@
+{"best_params": {"num_particles": 30, "max_iter": 90, "w": 0.5, "c1": 1.0, "c2": 2.0, "lambda_l2": 0.01}, "global_eval_count": 90000}
